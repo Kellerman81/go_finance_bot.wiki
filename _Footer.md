@@ -1,0 +1,1 @@
+⚠️ Trading involves risk of loss. go_finance_bot is provided as is, without warranty, and is not financial advice. See [Risk and Security Warnings](Risk-and-Security-Warnings). · [Source](https://github.com/Kellerman81/go_finance_bot) · [Issues](https://github.com/Kellerman81/go_finance_bot/issues)
